@@ -108,7 +108,6 @@ export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <SafeAreaView style={styles.safe}>
-        {/* Header */}
         <View style={styles.header}>
           <View>
             <Text style={styles.headerRoute}>ALA → AMS</Text>

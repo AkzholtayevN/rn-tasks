@@ -45,7 +45,6 @@ export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <SafeAreaView style={styles.safe}>
-        {/* Header */}
         <View style={styles.header}>
           <Text style={styles.headerTitle}>Выбор мест</Text>
           <View style={styles.headerBadge}>
@@ -53,18 +52,14 @@ export default function App() {
           </View>
         </View>
 
-        {/* Train info */}
         <TrainInfo />
 
-        {/* Hint */}
         <HintBanner />
 
-        {/* Wagon map — full remaining space */}
         <View style={styles.mapArea}>
           <WagonMap />
         </View>
 
-        {/* Selected seats + booking panel */}
         <SelectedSeatsPanel />
       </SafeAreaView>
     </GestureHandlerRootView>
