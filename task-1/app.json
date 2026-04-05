@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Avia Search",
+    "slug": "task-1-avia-search",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.aviasearch"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a237e"
+      },
+      "package": "com.example.aviasearch"
+    }
+  }
+}
